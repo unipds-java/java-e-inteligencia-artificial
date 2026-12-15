@@ -113,6 +113,7 @@ Além dos conteúdos das disciplinas, este repositório também centraliza os c�
 - [JPA — Exercício Leilão](./lives/jpa-leilao)
 - [Spring — Pedidos](./lives/spring-pedidos)
 - [SDD na Prática](./lives/sdd-na-pratica)
+- [SDD4J — Especificações como Código](./lives/sdd4j-especificacoes-como-codigo)
 
 ---
 

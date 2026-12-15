@@ -1,0 +1,89 @@
+{
+  "skills": {
+    "conventional-commit": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "0c5976fd4e213aa5c8904c32d4216d66ea3f7010877f98eed4660d5e6d7cad60",
+      "skillPath": "skills/conventional-commit/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "diagrams": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "35ca007cea7d8bbc4b563c22a4f501378ac2a0a2e20b89f08e400fcd98a75e0b",
+      "skillPath": "skills/diagrams/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "drawio": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "b8b6c9c1a128f30e917c17dc5a688e8a913f3077faeedda7bcdf8a6e43c8c59b",
+      "skillPath": "skills/drawio/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "java-conventions": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "09e6d07dcd1185fac1aa764ea0b2d6476b30191891992be6b91049775c7043f6",
+      "skillPath": "skills/java-conventions/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "java-distiller": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "f54e75775ee0570df8cad309470f6a6b38ef4eb29eeee3dacc66f13e7c4d6b6f",
+      "skillPath": "skills/java-distiller/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "mermaid": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "da728d051113a3d5e917a9c5f0d12b4f7094cc38c34370e4d710a8eea1f72059",
+      "skillPath": "skills/mermaid/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "sdd4j": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "19e72519ea2305fc265b374799a3b15c91a3985341f24db44925c5acdb4d2b4c",
+      "skillPath": "skills/sdd4j/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "sdd4j-ears-tests": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "f90b9d2d9a8fd2af4b654202186425f886641f909f94ee492d3fd6aab56a2973",
+      "skillPath": "skills/sdd4j-ears-tests/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "sdd4j-hexagonal": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "c1d78d82569870cac7d369089c4eae651d78911b7b7d8a9b14eaecae0feec748",
+      "skillPath": "skills/sdd4j-hexagonal/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "sdd4j-package-by-feature": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "0809b38f0d5b001160aeed3b3e54f9f6e1f549f84309b9148914b7eb587751d5",
+      "skillPath": "skills/sdd4j-package-by-feature/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "sdd4j-package-by-layer": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "a838e4f7b7c37b2e2c5a13e7458af51d168b7010b3b59d8caeb405b3bea6da5d",
+      "skillPath": "skills/sdd4j-package-by-layer/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    },
+    "spring-boot-server": {
+      "commit": "dd11aab9393e7b0e6c72fa7f448a9ccade039b53",
+      "computedHash": "7f48f690cb252a80dba1ffe9d064363a1932decba1b12bce828697b3c899482d",
+      "skillPath": "skills/spring-boot-server/SKILL.md",
+      "source": "soujava/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

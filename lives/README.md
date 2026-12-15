@@ -13,6 +13,7 @@ Este diretório reúne códigos, exercícios, projetos e materiais complementare
 - [JPA — Exercício Leilão](./jpa-leilao)
 - [Spring — Pedidos](./spring-pedidos)
 - [SDD na Prática](./sdd-na-pratica)
+- [SDD4J — Especificações como Código](./sdd4j-especificacoes-como-codigo)
 
 ## Sobre os materiais
 
