@@ -35,7 +35,7 @@ A capacidade `emprestimo` faz parte do domínio planejado da API de biblioteca, 
    ```bash
    npx skills add soujava/agent-skills
    ```
-3. O setup do SDD4J registrou:
+3. `/sdd4j setup` registrou:
    - arquitetura hexagonal;
    - especificação em português;
    - rastreabilidade por annotation com enum `Rn`.
@@ -43,7 +43,7 @@ A capacidade `emprestimo` faz parte do domínio planejado da API de biblioteca, 
 5. `/sdd4j apply usuario` foi usado para convergir e implementar a capacidade com persistência em memória, boundary REST e testes rastreáveis.
 6. `/sdd4j verify usuario` identificou um drift semântico no tamanho mínimo do nome.
 7. A especificação evoluiu explicitamente para o novo parâmetro de negócio.
-8. Depois, a especificação evoluiu novamente para incluir e-mail como identidade pública única.
+8. Depois, usando `/sdd4j new usuario`, a especificação evoluiu novamente para incluir e-mail como identidade pública única.
 9. `/sdd4j apply usuario` foi usado novamente para convergir a implementação para o novo contrato.
 
 ## Estado final da implementação
